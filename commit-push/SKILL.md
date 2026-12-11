@@ -1,13 +1,13 @@
 ---
 name: commit-push
-description: Full git workflow. Batch commit, push, open a PR, run the pr-review skill, apply fixes, loop until clean, then create the next branch after the user confirms the PR merged. Needs the pr-review skill installed next to it.
+description: Full git workflow. Batch commit, push, open a PR, run a review (your review tool, or the built-in checklist), apply fixes, loop until clean, then create the next branch after the user confirms the PR merged.
 ---
 
 # Commit, Push, PR, and Branch Workflow
 
 End-to-end git workflow from uncommitted changes to a merged PR with a fresh branch ready to go.
 
-Review is handled by the in-house **`pr-review` skill**: one strong session reviews the diff with full repo context, every candidate finding goes through a fresh-context refuter, and only verified findings are reported — in this workflow's exact recommended/all/none format. It starts immediately on PR open, uses the observed hosted review state, and waits only for an active review on the current head. Known absent or unavailable reviewers add no discovery delay; the full local review and fresh-context refutation still run. Human reviewer comments still fold into the same loop (Phase 4 step 2).
+Review uses whatever review step you have: a review skill or command, a hosted review bot, or a human reviewer. If you have none, the built-in checklist in Phase 4 runs. Every finding is checked against the actual code before it is reported, in this workflow's recommended/all/none format. Human reviewer comments fold into the same loop (Phase 4 step 2).
 
 ## Cardinal Rule: Never Lose Uncommitted Work
 
@@ -284,7 +284,7 @@ PR #<number> is open:
 - GitHub: https://github.com/<owner>/<repo>/pull/<number>
 ```
 
-The review runs via the `pr-review` skill immediately after the PR opens. See Phase 4.
+The review runs immediately after the PR opens. See Phase 4.
 
 To get the owner and repo name if not already known:
 ```bash
@@ -293,40 +293,51 @@ gh repo view --json owner,name -q '"\(.owner.login)/\(.name)"'
 
 ---
 
-## Phase 4: PR Review Loop (in-house /pr-review skill)
+## Phase 4: PR Review Loop
 
-Review starts immediately. Read hosted review state once when the PR opens; run the local review alongside an active current-head review, without waiting for known absent or unavailable reviewers:
+Review starts immediately after the PR opens.
 
-1. **Invoke the `pr-review` skill** on PR #<number> (dry-run — findings go to chat, nothing posts to GitHub unless the user asks). The skill does the whole job: gathers the diff + repo rules + blame history, reviews with all lenses in one strong session, sends every candidate finding through a fresh-context refuter, and reports **only what survives** — already in this workflow's exact format (numbered findings with verdict + evidence + per-item `Fix` / `Reply-intentional` / `Skip` recommendation, ending with the four-way choice line: **recommended / all / none / specific numbers**).
+1. **Run a review on PR #<number>.** Use your review tool if you have one: a review skill or slash command, a hosted review bot already on the repo, or a human reviewer. Findings go to chat; nothing posts to GitHub unless the user asks. If you have no review tool, run the built-in checklist below yourself.
+2. If the user pastes reviewer comments in chat (human reviewers, or any external tool), treat them as more candidates. Check each against the actual code before you present it. Never relay a reviewer comment verbatim without checking it.
+3. **Check every candidate before you report it.** Give each one to a fresh context (a subagent or a new session) with only the finding, the diff, and the code it names, and ask it to disprove the finding. Report only what survives. Group symptoms of one root cause into one finding.
 
-2. If the user pastes reviewer comments in chat (human reviewers, or any external tool), hand them to the same review as additional candidates — investigate each against the actual code before presenting, same verdicts, same format. Never relay a reviewer comment verbatim without checking it.
+**Built-in checklist** (use it when you have no review tool, and on top of one when the diff is risky). Read the full diff and every changed file whole, then look for:
 
-Read the hosted review context described in `pr-review` while gathering PR facts. Import existing bot findings into the same verified fix loop and reuse that head's GitHub snapshot; refresh it only after a new push, completion callback or other new evidence. After every push, compare each hosted review's reviewed SHA with the current PR head. Report local review, hosted review, and required checks separately; a local clean result must not imply the GitHub bot reviewed the latest head. Do not post review-trigger comments or change hosted settings without explicit authorization.
+- Correctness: broken logic, wrong variable, off-by-one, an unhandled error path, an error swallowed without a log.
+- Callers: a changed function, table, or helper whose callers or readers now break.
+- Security: credentials or tokens in source, unchecked user input, auth bypass.
+- Tests: deleted or weakened tests, new behavior with no test, a test that cannot fail.
+- Leftovers: debug prints, commented-out code, hardcoded test values.
+- Rules: anything that breaks the repo's AGENTS.md, CLAUDE.md, or contributing guide.
 
-**Wait only for an active current-head review (AL, 2026-11-28).** Follow `pr-review` → "Wait only for an active review on the current head". Skip the two-minute discovery wait when a reviewer is already known to be absent, not triggered, stale, out of credits or trial-expired. After a push, inspect hosted state once and start a background wait only when the new head has an active review. Import and independently verify earlier findings, keep the full local review/fresh-context refutation, and never trigger a paid review or change integrations without authorization.
+Each finding needs a `file:line` on a changed line, the code that makes it wrong, and a concrete failure ("when X happens, Y breaks"). A finding without these is dropped.
 
-Before reporting ready, give one receipt: exact head SHA; local checks/results and unrun checks; each hosted reviewer's state and reviewed SHA; effective rule blocker (or none/unknown); deployment verification and rollback next step (or not applicable). Absent checks are not pending. Keep every change in a PR and leave merges and production actions to explicit approval.
+**Report format:** numbered findings, each with its evidence and a recommendation (`Fix` / `Reply-intentional` / `Skip`), ending with the choice line: **recommended / all / none / specific numbers**.
 
-**If zero findings survive:** say "Review clean — <K> candidates raised, all refuted." and move to Phase 5.
+If a hosted review bot runs on the repo, compare its reviewed SHA with the current PR head after every push, and report local review, hosted review, and required checks separately. A clean local result does not mean the bot reviewed the latest head. Do not post review-trigger comments or change hosted settings without explicit authorization.
+
+Before reporting ready, give one receipt: exact head SHA; local checks/results and unrun checks; each hosted reviewer's state and reviewed SHA (if any); deployment verification and rollback next step (or not applicable). Keep every change in a PR and leave merges and production actions to explicit approval.
+
+**If zero findings survive:** say "Review clean: <K> candidates raised, all refuted." and move to Phase 5.
 
 **If findings survive**, the report is already in front of the user. Then:
 
-3. Wait for the user's reply (**recommended / all / none / specific numbers**). Only act on confirmed items.
-4. Apply the confirmed **Fix** items using Edit/Write tools.
-5. Stage and commit the fixes:
+4. Wait for the user's reply (**recommended / all / none / specific numbers**). Only act on confirmed items.
+5. Apply the confirmed **Fix** items using Edit/Write tools.
+6. Stage and commit the fixes:
    ```
    fix(review): address review findings
    ```
-6. Push:
+7. Push:
    ```bash
    git push
    ```
-7. For items resolved as **Reply-intentional**, post the reasoning to the PR so human reviewers see the judgment call:
+8. For items resolved as **Reply-intentional**, post the reasoning to the PR so human reviewers see the judgment call:
    ```bash
    gh pr comment <PR_NUMBER> --body "Intentional - <reason>"
    ```
-8. If code changed, re-run the `pr-review` skill scoped to the new commits (its re-review mode examines only the new diff and reports Important findings only — no fresh round of nits).
-9. Repeat until no open findings remain. If every remaining finding was resolved as **Reply-intentional** with no code changes, there's nothing to re-review — move to Phase 5.
+9. If code changed, review only the new commits, and report only important findings (no fresh round of nits).
+10. Repeat until no open findings remain. If every remaining finding was resolved as **Reply-intentional** with no code changes, there's nothing to re-review — move to Phase 5.
 
 ---
 
@@ -382,7 +393,7 @@ When the user says "PR complete":
 |---|---|
 | Push rejected (not up to date) | `git pull --rebase origin main` then push again |
 | PR already exists for this branch | Skip `gh pr create`, use existing PR number |
-| pr-review skill unavailable or errors | Report it, ask whether to proceed without review (never block the git flow on the review step) |
+| Review tool unavailable or errors | Run the built-in checklist, or report it and ask whether to proceed without review (never block the git flow on the review step) |
 | Review taking unusually long (huge PR) | Tell user; offer to proceed and review post-push |
 | Merge conflicts on rebase | Stop, show the conflicts, ask user how to resolve |
 | `gh` not authenticated | Stop and tell user: `gh auth login` |
@@ -400,15 +411,7 @@ Phase 1:  Inspect (one parallel block; FULL diff, every line, + changed code fil
 Phase 1b: Light review
 Phase 2:  Batch commit (grouped, no PNGs, 2-4 commits per Bash call under set -e)
 Phase 3:  Push + PR to main
-Phase 4:  /pr-review loop (starts immediately, waits only for an active current-head review, skips known absent/unavailable reviewers, one combined report, refutation-verified findings in recommended/all/none/specific format, fix confirmed, comment intentional on the rest, re-review new commits only, repeat)
+Phase 4:  Review loop (your review tool or the built-in checklist, every finding checked by a fresh context, recommended/all/none/specific format, fix confirmed, comment intentional on the rest, re-review new commits only, repeat)
 Phase 5:  Wait for user to say "PR complete"
 Phase 6:  Create next branch off main
 ```
-
-## pr-review cheat sheet
-
-- Invoke: the `pr-review` skill on the PR number (or `local` for working tree vs origin/main)
-- Dry-run by default — say "post it" to publish the review to GitHub (one atomic review, `<!-- pr-review-skill -->` marker)
-- Re-review after new commits examines only the new diff (Important findings only)
-- Rejected finding -> one line in the skill's `references/suppressions.md` (won't re-flag); new team rule -> `references/review-rules.md`
-- Train it: thumbs-up/thumbs-down react on comments; reply with context to teach reasoning

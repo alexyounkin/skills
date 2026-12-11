@@ -18,6 +18,11 @@ the user would ship as if they made it. The rubric is their past rejections, so 
 score shows how close it is. If the user finds the em dash or the wrong number, the
 loop failed. An open direction goes to `output-test` first; this loop polishes the pick.
 
+**Works with [`verify`](../verify/).** Use `dial-in` to make an output better and to
+improve the process: it scores, fixes, and turns the user's edits into rubric lines.
+Use `verify` to prove a claim is true: a number, a render, a fix, a behavior. Step 3
+below calls `verify` for the facts. A rubric score is not a fact check.
+
 ## Pick the rubric
 
 | Output | Rubric | Facts check |
@@ -25,7 +30,7 @@ loop failed. An open direction goes to `output-test` first; this loop polishes t
 | Reel script, hook, caption | `rubrics/reel-script.md` | Source file per number; watch the render if there is one |
 | Sales copy: page, ad, email, DM, VSL | `rubrics/sales-copy.md` | Offer and proof sources |
 | Research note, market update, report, slide | `rubrics/research-note.md` | Live web search, contract below |
-| Code, PR, bot, pipeline | `rubrics/code-pr.md` | Run it, then the `pr-review` skill |
+| Code, PR, bot, pipeline | `rubrics/code-pr.md` | `verify` on the behavior, then your review step |
 | Text in the user's own voice | `rubrics/writing.md` | Live web search on hard numbers |
 
 Every output also scores `rubrics/all.md`. A mixed output scores every rubric
@@ -51,7 +56,7 @@ Then write the reader in one line: who, where, register.
 2. **Gate.** If you have a mechanical slop checker (a banned-word or em dash
    linter), run it on reader-facing text.
 3. **Facts.** You hold the sources, so check every claim on the reviewer's TO
-   VERIFY list against its source: VERIFIED, NOT VERIFIED, or INCONCLUSIVE. Then
+   VERIFY list with the `verify` method: VERIFIED, NOT VERIFIED, or INCONCLUSIVE. Then
    read the sources for what the draft leaves out: a dropped cost, risk, or date
    that changes the reader's picture counts as a failed fact (and fails RS10 for
    reels). Cut a claim you cannot verify; never leave a marker in the output.

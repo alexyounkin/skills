@@ -13,7 +13,7 @@ How an agent uses this repo.
 1. Pick the skill whose `description` matches the task.
 2. Read its whole `SKILL.md` before you start. Read a file under `references/` or `rubrics/` when the skill tells you to.
 3. Follow the steps in order. The steps are the skill; do not swap them for your own process.
-4. When a skill names another skill (for example `commit-push` runs `pr-review`), use that skill's folder in this repo.
+4. When a skill names another skill (for example `dial-in` calls `verify` for the facts), use that skill's folder in this repo.
 5. Run scripts from the skill's own `scripts/` folder. They use Python 3; `output-test/scripts/shoot.py` also needs Playwright.
 
 ## Installing for a user

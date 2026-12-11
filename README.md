@@ -8,19 +8,23 @@ Agent skills for writing, reviewing, and shipping work with AI. Each folder is o
 |---|---|
 | [anti-ai-slop](anti-ai-slop/) | Finds and removes AI writing tells so prose reads like a person wrote it. |
 | [copy-editor](copy-editor/) | Rewrites text with 4 options per line; you pick, mix, or ask for a retry. |
-| [core](core/) | Strips an argument down to the one claim it rests on, then tests whether it holds. |
-| [go-deeper](go-deeper/) | Turns a task into the deeper version of itself and waits for your go before work starts. |
-| [dial-in](dial-in/) | A score, fix, and rescore loop against a rubric of real rejections, with a fact check. |
 | [output-test](output-test/) | Builds several real versions of a page, chart, or message on one review page so you pick before anything changes. |
-| [pr-review](pr-review/) | Reviews a PR or local diff and reports only findings that survive a fresh-context refutation. |
-| [commit-push](commit-push/) | Commit, push, open a PR, run `pr-review`, fix, and loop until clean, without losing uncommitted work. |
+| [commit-push](commit-push/) | Commit, push, open a PR, run a review, fix, and loop until clean, without losing uncommitted work. |
 
-Some skills use others. Install them together:
+### The quality pair: dial-in and verify
 
-- `commit-push` needs `pr-review`.
-- `dial-in` uses `anti-ai-slop`, and `pr-review` for code.
+| Skill | What it does | Use it when |
+|---|---|---|
+| [dial-in](dial-in/) | Scores an output against a rubric of real rejections, fixes it, rescores, and turns your edits into new rubric lines. | You want the output better, and the process to learn. |
+| [verify](verify/) | Proves or disproves one claim with fresh evidence and returns VERIFIED, NOT VERIFIED, or INCONCLUSIVE. | You need to know a claim is true: a number, a render, a fix, a behavior. |
+
+dial-in calls verify for the facts. Install them together.
+
+### Dependencies
+
+- `dial-in` uses `verify` and `anti-ai-slop`.
 - `output-test` uses `anti-ai-slop` and `copy-editor`, and hands the pick to `dial-in`.
-- `core` and `go-deeper` follow the `anti-ai-slop` rules.
+- `commit-push` works alone. It uses your review tool if you have one, or its built-in checklist.
 
 ## Secret sauce
 
@@ -46,7 +50,7 @@ Replace `<name>` with the folder name, for example `anti-ai-slop`.
 
 ## Credits
 
-`anti-ai-slop` merges word lists and rules from four MIT-licensed projects. Their notices are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and in [anti-ai-slop/LICENSES/](anti-ai-slop/LICENSES/). `go-deeper` quotes one prompt from an essay by Felix Rieseberg, with credit.
+`anti-ai-slop` merges word lists and rules from four MIT-licensed projects. Their notices are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and in [anti-ai-slop/LICENSES/](anti-ai-slop/LICENSES/). `verify` adapts parts of Lauren Tan's `create-verification-skill` (MIT); see its Credits section.
 
 ## License
 
