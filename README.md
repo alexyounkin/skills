@@ -22,9 +22,9 @@ Some skills use others. Install them together:
 - `output-test` uses `anti-ai-slop` and `copy-editor`, and hands the pick to `dial-in`.
 - `core` and `go-deeper` follow the `anti-ai-slop` rules.
 
-## Secret sauce library
+## Secret sauce
 
-The AI frameworks behind these skills live in a separate repo. See [secret-sauce/](secret-sauce/) for the index (coming soon).
+The mental models behind these skills live in my mental-models repo → https://github.com/alexyounkin/mental-models. The full list, by folder, is in [secret-sauce/](secret-sauce/).
 
 ## Install
 

@@ -5,7 +5,7 @@ How an agent uses this repo.
 ## Layout
 
 - One folder per skill at the root. Each has a `SKILL.md` with `name` and `description` frontmatter. Some have `references/`, `rubrics/`, `scripts/`, or `LICENSES/` next to it.
-- `secret-sauce/` is an index of AI frameworks in another repo. It holds links only, no skill.
+- `secret-sauce/` lists the mental models in the alexyounkin/mental-models repo, with links. It holds links only, no skill.
 - `THIRD-PARTY-NOTICES.md` lists the licenses of outside work used in a skill.
 
 ## Using a skill

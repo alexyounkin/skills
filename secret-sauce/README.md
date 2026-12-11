@@ -1,43 +1,153 @@
-# Secret sauce library
+# Secret sauce
 
-The AI frameworks behind these skills: how to work with agents, check their output, and scale them. Each one is a short file in the [`ai/` folder of alexyounkin/mental-models](https://github.com/alexyounkin/mental-models/tree/main/ai).
+The secret sauce: the mental models behind these skills live in my mental-models repo → https://github.com/alexyounkin/mental-models
 
-The skills in this repo are the procedures. These frameworks are the thinking under them.
+The repo is being filled now, so some links below do not open yet.
 
-**Status: coming soon.** The `ai/` folder is not published yet, so every link below is a planned path.
+## Thinking
 
-## Working with agents
+- [First principles](https://github.com/alexyounkin/mental-models/blob/main/thinking/first-principles.md)
+- [Inversion and pre-mortem](https://github.com/alexyounkin/mental-models/blob/main/thinking/inversion-and-pre-mortem.md)
+- [Second-order effects](https://github.com/alexyounkin/mental-models/blob/main/thinking/second-order-effects.md)
+- [Expected value](https://github.com/alexyounkin/mental-models/blob/main/thinking/expected-value.md)
+- [Opportunity cost](https://github.com/alexyounkin/mental-models/blob/main/thinking/opportunity-cost.md)
+- [Regret minimization](https://github.com/alexyounkin/mental-models/blob/main/thinking/regret-minimization.md)
+- [Weighted decision matrix](https://github.com/alexyounkin/mental-models/blob/main/thinking/weighted-decision-matrix.md)
+- [Feynman clarity test](https://github.com/alexyounkin/mental-models/blob/main/thinking/feynman-clarity-test.md)
+- [Munger's latticework](https://github.com/alexyounkin/mental-models/blob/main/thinking/mungers-latticework.md)
+- [Biases and fallacies](https://github.com/alexyounkin/mental-models/blob/main/thinking/biases-and-fallacies.md)
+- [Branson's decision framework](https://github.com/alexyounkin/mental-models/blob/main/thinking/bransons-decision-framework.md)
+- [Franklin's moral algebra](https://github.com/alexyounkin/mental-models/blob/main/thinking/franklins-moral-algebra.md)
+- [Circle of competence](https://github.com/alexyounkin/mental-models/blob/main/thinking/circle-of-competence.md)
+- [One-way vs two-way doors](https://github.com/alexyounkin/mental-models/blob/main/thinking/one-way-vs-two-way-doors.md)
+- [Eisenhower matrix](https://github.com/alexyounkin/mental-models/blob/main/thinking/eisenhower-matrix.md)
+- [Pareto 80/20](https://github.com/alexyounkin/mental-models/blob/main/thinking/pareto-80-20.md)
+- [Occam's and Hanlon's razors](https://github.com/alexyounkin/mental-models/blob/main/thinking/occams-and-hanlons-razors.md)
+- [Chesterton's fence](https://github.com/alexyounkin/mental-models/blob/main/thinking/chestertons-fence.md)
+- [Map is not the territory](https://github.com/alexyounkin/mental-models/blob/main/thinking/map-is-not-the-territory.md)
+- [Margin of safety](https://github.com/alexyounkin/mental-models/blob/main/thinking/margin-of-safety.md)
+- [Base rates and Bayesian updating](https://github.com/alexyounkin/mental-models/blob/main/thinking/base-rates-and-bayesian-updating.md)
+- [OODA loop](https://github.com/alexyounkin/mental-models/blob/main/thinking/ooda-loop.md)
+- [10/10/10](https://github.com/alexyounkin/mental-models/blob/main/thinking/10-10-10.md)
+- [Lindy effect and via negativa](https://github.com/alexyounkin/mental-models/blob/main/thinking/lindy-effect-and-via-negativa.md)
 
-| Framework | What it is | Status |
-|---|---|---|
-| [The verification loop](https://github.com/alexyounkin/mental-models/blob/main/ai/verification-loop.md) | The agent checks its own output against a checklist before a person sees it. | coming soon |
-| [The working loop](https://github.com/alexyounkin/mental-models/blob/main/ai/working-loop.md) | Goal, context, review, save. | coming soon |
-| [Model, context, user, output](https://github.com/alexyounkin/mental-models/blob/main/ai/model-context-user-output.md) | Find which of the four parts made the bad result. | coming soon |
-| [Earned autonomy](https://github.com/alexyounkin/mental-models/blob/main/ai/earned-autonomy.md) | Give an agent more freedom only after it shows good results. | coming soon |
-| [Expertise capture](https://github.com/alexyounkin/mental-models/blob/main/ai/expertise-capture.md) | Get the rules out of an expert's head and into the agent's context. | coming soon |
-| [Goal to workflow](https://github.com/alexyounkin/mental-models/blob/main/ai/goal-to-workflow.md) | Turn a goal into a job brief an agent can do. | coming soon |
-| [Outcome then constraint](https://github.com/alexyounkin/mental-models/blob/main/ai/outcome-then-constraint.md) | Pick one outcome, then fix the one thing that limits it. | coming soon |
-| [Simplify then automate](https://github.com/alexyounkin/mental-models/blob/main/ai/simplify-then-automate.md) | Delete waste before you automate a step. | coming soon |
-| [Demo to daily use](https://github.com/alexyounkin/mental-models/blob/main/ai/demo-to-daily-use.md) | Move an AI tool from a demo to a daily habit. | coming soon |
-| [Learning path](https://github.com/alexyounkin/mental-models/blob/main/ai/learning-path.md) | The order in which a beginner learns these. | coming soon |
-| [The smallest useful harness](https://github.com/alexyounkin/mental-models/blob/main/ai/the-smallest-useful-harness.md) | Prompt, context pack, or checks: the least setup that does the job. | coming soon |
-| [First-principles decision engine](https://github.com/alexyounkin/mental-models/blob/main/ai/first-principles-decision-engine.md) | Break a decision down to what is true, then build it back up. | coming soon |
+## AI
 
-## Building and scaling
+- [The verification loop](https://github.com/alexyounkin/mental-models/blob/main/ai/the-verification-loop.md)
+- [The smallest useful harness](https://github.com/alexyounkin/mental-models/blob/main/ai/the-smallest-useful-harness.md)
+- [Working loop](https://github.com/alexyounkin/mental-models/blob/main/ai/working-loop.md)
+- [Model, context, user, output](https://github.com/alexyounkin/mental-models/blob/main/ai/model-context-user-output.md)
+- [Earned autonomy](https://github.com/alexyounkin/mental-models/blob/main/ai/earned-autonomy.md)
+- [Expertise capture](https://github.com/alexyounkin/mental-models/blob/main/ai/expertise-capture.md)
+- [Goal to workflow](https://github.com/alexyounkin/mental-models/blob/main/ai/goal-to-workflow.md)
+- [Outcome then constraint](https://github.com/alexyounkin/mental-models/blob/main/ai/outcome-then-constraint.md)
+- [Simplify then automate](https://github.com/alexyounkin/mental-models/blob/main/ai/simplify-then-automate.md)
+- [Demo to daily use](https://github.com/alexyounkin/mental-models/blob/main/ai/demo-to-daily-use.md)
+- [Learning path](https://github.com/alexyounkin/mental-models/blob/main/ai/learning-path.md)
+- [What AI can't solve](https://github.com/alexyounkin/mental-models/blob/main/ai/what-ai-cant-solve.md)
+- [AI-native organizations](https://github.com/alexyounkin/mental-models/blob/main/ai/ai-native-organizations.md)
+- [Closed-loop companies](https://github.com/alexyounkin/mental-models/blob/main/ai/closed-loop-companies.md)
+- [AI agents are the new SaaS](https://github.com/alexyounkin/mental-models/blob/main/ai/ai-agents-are-the-new-saas.md)
+- [Six skills for the agentic era](https://github.com/alexyounkin/mental-models/blob/main/ai/six-skills-for-the-agentic-era.md)
+- [Workflow-based thinking](https://github.com/alexyounkin/mental-models/blob/main/ai/workflow-based-thinking.md)
+- [Self-improving agent skills](https://github.com/alexyounkin/mental-models/blob/main/ai/self-improving-agent-skills.md)
+- [Musk's algorithm](https://github.com/alexyounkin/mental-models/blob/main/ai/musks-algorithm.md)
+- [Vertical vs horizontal agents](https://github.com/alexyounkin/mental-models/blob/main/ai/vertical-vs-horizontal-agents.md)
+- [Output testing](https://github.com/alexyounkin/mental-models/blob/main/ai/output-testing.md)
+- [Anti-slop rules](https://github.com/alexyounkin/mental-models/blob/main/ai/anti-slop-rules.md)
+- [Human approval levels](https://github.com/alexyounkin/mental-models/blob/main/ai/human-approval-levels.md)
+- [Model routing and cost](https://github.com/alexyounkin/mental-models/blob/main/ai/model-routing-and-cost.md)
+- [Evals: test the output](https://github.com/alexyounkin/mental-models/blob/main/ai/evals-test-the-output.md)
+- [MCP and tools in plain words](https://github.com/alexyounkin/mental-models/blob/main/ai/mcp-and-tools-in-plain-words.md)
+- [RAG vs long context](https://github.com/alexyounkin/mental-models/blob/main/ai/rag-vs-long-context.md)
+- [Git basics for non-coders](https://github.com/alexyounkin/mental-models/blob/main/ai/git-basics-for-non-coders.md)
 
-| Framework | What it is | Status |
-|---|---|---|
-| [Scaling agents vertically vs horizontally](https://github.com/alexyounkin/mental-models/blob/main/ai/vertical-vs-horizontal-agents.md) | One agent that learns everything, or many specialized agents, and the risk of each. | coming soon |
-| [The context layer is the brain](https://github.com/alexyounkin/mental-models/blob/main/ai/context-layer-is-the-brain.md) | Keep context in folders, so you can move it to a different agent or model. | coming soon |
-| [Prompt vs skill vs agent vs workflow](https://github.com/alexyounkin/mental-models/blob/main/ai/prompt-skill-agent-workflow.md) | When to use each one. | coming soon |
-| [Context window and tokens, in plain words](https://github.com/alexyounkin/mental-models/blob/main/ai/context-window-and-tokens.md) | Why long chats get worse, and when to start a new chat. | coming soon |
-| [Human approval levels](https://github.com/alexyounkin/mental-models/blob/main/ai/human-approval-levels.md) | Which actions an agent can do alone, and which need a person. | coming soon |
-| [Model routing and cost](https://github.com/alexyounkin/mental-models/blob/main/ai/model-routing-and-cost.md) | A cheap model for reading, a strong model for hard builds. | coming soon |
-| [Evals: test the output, not the vibe](https://github.com/alexyounkin/mental-models/blob/main/ai/evals.md) | A small fixed test set for each agent job. | coming soon |
-| [MCP and tools, in plain words](https://github.com/alexyounkin/mental-models/blob/main/ai/mcp-and-tools.md) | What a tool connection gives an agent. | coming soon |
-| [RAG vs long context](https://github.com/alexyounkin/mental-models/blob/main/ai/rag-vs-long-context.md) | When search is better than pasting everything in. | coming soon |
-| [Git basics for non-coders](https://github.com/alexyounkin/mental-models/blob/main/ai/git-basics-for-non-coders.md) | Branch, commit, pull request, merge, and why the agent opens a PR. | coming soon |
+## Business
 
-## Use it with your AI
+- [The perfect business, 5 advantages](https://github.com/alexyounkin/mental-models/blob/main/business/the-perfect-business-5-advantages.md)
+- [CENTS](https://github.com/alexyounkin/mental-models/blob/main/business/cents.md)
+- [Constraint diagnosis](https://github.com/alexyounkin/mental-models/blob/main/business/constraint-diagnosis.md)
+- [Five scaling frameworks](https://github.com/alexyounkin/mental-models/blob/main/business/five-scaling-frameworks.md)
+- [$100M scaling roadmap](https://github.com/alexyounkin/mental-models/blob/main/business/100m-scaling-roadmap.md)
+- [Repeatable acquisition and founder handoff](https://github.com/alexyounkin/mental-models/blob/main/business/repeatable-acquisition-and-founder-handoff.md)
+- [Cash goal to inputs](https://github.com/alexyounkin/mental-models/blob/main/business/cash-goal-to-inputs.md)
+- [Sell outcomes to boring businesses](https://github.com/alexyounkin/mental-models/blob/main/business/sell-outcomes-to-boring-businesses.md)
+- [AI-native agency model](https://github.com/alexyounkin/mental-models/blob/main/business/ai-native-agency-model.md)
+- [Jobs to be done](https://github.com/alexyounkin/mental-models/blob/main/business/jobs-to-be-done.md)
+- [Theory of constraints](https://github.com/alexyounkin/mental-models/blob/main/business/theory-of-constraints.md)
+- [Flywheel and hedgehog](https://github.com/alexyounkin/mental-models/blob/main/business/flywheel-and-hedgehog.md)
+- [7 Powers](https://github.com/alexyounkin/mental-models/blob/main/business/7-powers.md)
+- [Porter's five forces](https://github.com/alexyounkin/mental-models/blob/main/business/porters-five-forces.md)
+- [Business model canvas](https://github.com/alexyounkin/mental-models/blob/main/business/business-model-canvas.md)
+- [Build, measure, learn](https://github.com/alexyounkin/mental-models/blob/main/business/build-measure-learn.md)
+- [40% PMF test](https://github.com/alexyounkin/mental-models/blob/main/business/40-percent-pmf-test.md)
+- [1,000 true fans](https://github.com/alexyounkin/mental-models/blob/main/business/1000-true-fans.md)
+- [Default alive / do things that don't scale](https://github.com/alexyounkin/mental-models/blob/main/business/default-alive-do-things-that-dont-scale.md)
+- [Blue ocean](https://github.com/alexyounkin/mental-models/blob/main/business/blue-ocean.md)
 
-Give your agent the link to one framework and ask it to apply that framework to your task. To use the whole set, give it the folder link: `https://github.com/alexyounkin/mental-models/tree/main/ai`.
+## Offers and sales
+
+- [$100M Offers: value equation, grand slam offer](https://github.com/alexyounkin/mental-models/blob/main/offers-and-sales/100m-offers-value-equation-grand-slam-offer.md)
+- [$100M Leads: core four, lead magnets](https://github.com/alexyounkin/mental-models/blob/main/offers-and-sales/100m-leads-core-four-lead-magnets.md)
+- [Two-sided placement](https://github.com/alexyounkin/mental-models/blob/main/offers-and-sales/two-sided-placement.md)
+- [Fulfillment at scale](https://github.com/alexyounkin/mental-models/blob/main/offers-and-sales/fulfillment-at-scale.md)
+- [AI operator delivery](https://github.com/alexyounkin/mental-models/blob/main/offers-and-sales/ai-operator-delivery.md)
+- [CLOSER](https://github.com/alexyounkin/mental-models/blob/main/offers-and-sales/closer.md)
+- [SPIN](https://github.com/alexyounkin/mental-models/blob/main/offers-and-sales/spin.md)
+- [Gap selling](https://github.com/alexyounkin/mental-models/blob/main/offers-and-sales/gap-selling.md)
+- [Tactical empathy](https://github.com/alexyounkin/mental-models/blob/main/offers-and-sales/tactical-empathy.md)
+- [Sandler pain funnel](https://github.com/alexyounkin/mental-models/blob/main/offers-and-sales/sandler-pain-funnel.md)
+- [BANT/MEDDIC](https://github.com/alexyounkin/mental-models/blob/main/offers-and-sales/bant-meddic.md)
+- [Cialdini's 7 principles](https://github.com/alexyounkin/mental-models/blob/main/offers-and-sales/cialdinis-7-principles.md)
+- [LTGP to CAC](https://github.com/alexyounkin/mental-models/blob/main/offers-and-sales/ltgp-to-cac.md)
+
+## Marketing and content
+
+- [12 copy hacks](https://github.com/alexyounkin/mental-models/blob/main/marketing-and-content/12-copy-hacks.md)
+- [13 marketing lessons](https://github.com/alexyounkin/mental-models/blob/main/marketing-and-content/13-marketing-lessons.md)
+- [Eight years of marketing principles](https://github.com/alexyounkin/mental-models/blob/main/marketing-and-content/eight-years-of-marketing-principles.md)
+- [Meta Ad Library shortcut](https://github.com/alexyounkin/mental-models/blob/main/marketing-and-content/meta-ad-library-shortcut.md)
+- [Personal brand workbook](https://github.com/alexyounkin/mental-models/blob/main/marketing-and-content/personal-brand-workbook.md)
+- [Five levels of awareness](https://github.com/alexyounkin/mental-models/blob/main/marketing-and-content/five-levels-of-awareness.md)
+- [AIDA / PAS / before-after-bridge](https://github.com/alexyounkin/mental-models/blob/main/marketing-and-content/aida-pas-before-after-bridge.md)
+- [StoryBrand](https://github.com/alexyounkin/mental-models/blob/main/marketing-and-content/storybrand.md)
+- [Hook, story, offer](https://github.com/alexyounkin/mental-models/blob/main/marketing-and-content/hook-story-offer.md)
+- [Positioning](https://github.com/alexyounkin/mental-models/blob/main/marketing-and-content/positioning.md)
+- [Mental availability](https://github.com/alexyounkin/mental-models/blob/main/marketing-and-content/mental-availability.md)
+- [Purple cow](https://github.com/alexyounkin/mental-models/blob/main/marketing-and-content/purple-cow.md)
+- [Smallest viable audience](https://github.com/alexyounkin/mental-models/blob/main/marketing-and-content/smallest-viable-audience.md)
+- [Hook, retain, reward](https://github.com/alexyounkin/mental-models/blob/main/marketing-and-content/hook-retain-reward.md)
+- [Content pillars and repurposing](https://github.com/alexyounkin/mental-models/blob/main/marketing-and-content/content-pillars-and-repurposing.md)
+- [Give, give, give, ask](https://github.com/alexyounkin/mental-models/blob/main/marketing-and-content/give-give-give-ask.md)
+
+## Leadership and teams
+
+- [Radical candor](https://github.com/alexyounkin/mental-models/blob/main/leadership-and-teams/radical-candor.md)
+- [Who: scorecard hiring](https://github.com/alexyounkin/mental-models/blob/main/leadership-and-teams/who-scorecard-hiring.md)
+- [Extreme ownership](https://github.com/alexyounkin/mental-models/blob/main/leadership-and-teams/extreme-ownership.md)
+- [Directly responsible individual](https://github.com/alexyounkin/mental-models/blob/main/leadership-and-teams/directly-responsible-individual.md)
+- [Maker's vs manager's schedule](https://github.com/alexyounkin/mental-models/blob/main/leadership-and-teams/makers-vs-managers-schedule.md)
+- [Managerial leverage](https://github.com/alexyounkin/mental-models/blob/main/leadership-and-teams/managerial-leverage.md)
+- [Five dysfunctions](https://github.com/alexyounkin/mental-models/blob/main/leadership-and-teams/five-dysfunctions.md)
+- [EOS rocks and scorecard](https://github.com/alexyounkin/mental-models/blob/main/leadership-and-teams/eos-rocks-and-scorecard.md)
+
+## Life and happiness
+
+- [Naval's almanack: wealth, judgment, happiness](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/navals-almanack-wealth-judgment-happiness.md)
+- [Desire loop and shiny objects](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/desire-loop-and-shiny-objects.md)
+- [Atomic Habits four laws](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/atomic-habits-four-laws.md)
+- [Main character framework](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/main-character-framework.md)
+- [Worry and the control test](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/worry-and-the-control-test.md)
+- [Pure awareness / noting](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/pure-awareness-noting.md)
+- [Seven Hermetic principles](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/seven-hermetic-principles.md)
+- [Dichotomy of control](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/dichotomy-of-control.md)
+- [Deep work](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/deep-work.md)
+- [Essentialism](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/essentialism.md)
+- [Hell yeah or no](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/hell-yeah-or-no.md)
+- [B = MAP](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/b-map.md)
+- [Growth mindset](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/growth-mindset.md)
+- [Antifragile and the barbell](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/antifragile-and-the-barbell.md)
+- [Parkinson's law](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/parkinsons-law.md)
+- [Compounding](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/compounding.md)
+- [Ikigai](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/ikigai.md)
+- [Energy audit](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/energy-audit.md)
