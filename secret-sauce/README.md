@@ -80,6 +80,7 @@ The secret sauce: the mental models behind these skills live in my mental-models
 - [Give, give, give, ask](https://github.com/alexyounkin/mental-models/blob/main/business/give-give-give-ask.md)
 - [Aligned incentives](https://github.com/alexyounkin/mental-models/blob/main/business/aligned-incentives.md)
 - [You can't change people](https://github.com/alexyounkin/mental-models/blob/main/business/you-cant-change-people.md)
+- [Integrity, intelligence, energy](https://github.com/alexyounkin/mental-models/blob/main/business/integrity-intelligence-energy.md)
 - [Maker's vs manager's schedule](https://github.com/alexyounkin/mental-models/blob/main/business/makers-vs-managers-schedule.md)
 - [Light vs deep work blocks](https://github.com/alexyounkin/mental-models/blob/main/business/light-vs-deep-work-blocks.md)
 - [Every business has shit](https://github.com/alexyounkin/mental-models/blob/main/business/every-business-has-shit.md)
@@ -120,3 +121,4 @@ The secret sauce: the mental models behind these skills live in my mental-models
 - [Mouth tape for sleep](https://github.com/alexyounkin/mental-models/blob/main/health/mouth-tape-for-sleep.md)
 - [Protein and fiber max](https://github.com/alexyounkin/mental-models/blob/main/health/protein-and-fiber-max.md)
 - [The core 4 supplements](https://github.com/alexyounkin/mental-models/blob/main/health/the-core-4-supplements.md)
+- [The right friends](https://github.com/alexyounkin/mental-models/blob/main/health/the-right-friends.md)
