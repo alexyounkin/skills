@@ -110,6 +110,7 @@ The secret sauce: the mental models behind these skills live in my mental-models
 - [There is only the present](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/there-is-only-the-present.md)
 - [Follow your curiosity (lifelong learning)](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/follow-your-curiosity.md)
 - [Choose what to give a f*ck about](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/choose-what-to-give-a-fuck-about.md)
+- [Nothing is personal](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/nothing-is-personal.md)
 
 ## Health
 
