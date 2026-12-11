@@ -96,6 +96,8 @@ The secret sauce: the mental models behind these skills live in my mental-models
 ## Life and happiness
 
 - [Naval's almanack](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/navals-almanack.md)
+- [Begin with the end in mind](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/begin-with-the-end-in-mind.md)
+- [Anti-vision](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/anti-vision.md)
 - [Happiness is a skill you train](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/happiness-is-a-skill.md)
 - [Desire loop and shiny objects](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/desire-loop-and-shiny-objects.md)
 - [Atomic Habits four laws](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/atomic-habits-four-laws.md)
