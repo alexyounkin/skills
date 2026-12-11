@@ -54,4 +54,4 @@ Replace `<name>` with the folder name, for example `anti-ai-slop`.
 
 ## License
 
-TODO: no license yet. Until a LICENSE file is added, all rights are reserved, except the third-party parts, which keep their own MIT licenses.
+MIT. See [LICENSE](LICENSE). The third-party parts keep their own MIT licenses; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
