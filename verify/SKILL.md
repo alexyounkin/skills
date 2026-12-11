@@ -155,8 +155,8 @@ This skill adapts ideas from Lauren Tan ([@poteto](https://github.com/poteto)). 
   `verify-<system>` skill per system, built from the repo and asking the user only
   what the code cannot show; exercising the real user path instead of internal or
   test-only paths; capturing the action and the resulting state, plus side effects;
-  checking what a dry run really skips; cleanup that keeps the evidence; and "prove
-  the generated skill once; a skill that never ran is a draft". [TEMPLATE.md](TEMPLATE.md)
+  checking what a dry run really skips; cleanup that keeps the evidence; and proving
+  the generated skill once ("A generated skill that was never executed is a draft, not a deliverable."). [TEMPLATE.md](TEMPLATE.md)
   follows its sections.
 - Her writing on agent verification, "Loops You Can Trust" and the pstack guide
   ([setup guide](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/01-setup.md)):

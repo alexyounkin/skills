@@ -72,7 +72,7 @@ Then classify the branch and act:
 | **PR on this branch is MERGED** | **STOP.** Tell the user: "`$BR`'s PR already merged — committing here stacks your work on a dead branch." Offer to cut a fresh branch off `origin/main` and carry the working-tree changes over (`git checkout -b <new> origin/main`), then continue on that branch. |
 | **PR on this branch is OPEN** | **STOP + confirm.** "`$BR` has open PR #N (\"title\"). Commit your whole working tree onto that PR, or move it to a new branch?" Wait for the answer. |
 | **Branch matches an automation pattern** — `agent/*`, `devin/*`, `claude/*`, or a `feat/*` the user did **not** create earlier in this session | **STOP + confirm.** "`$BR` looks like an engineer/automation branch, not your working branch. Move your work to a fresh branch off main first?" |
-| **Clean working branch** — the user's normal pattern (`botsv*`, `alexv*`, etc.) with no foreign PR | **Proceed.** |
+| **Clean working branch** — the user's normal pattern (`devv*`, `workv*`, etc.) with no foreign PR | **Proceed.** |
 
 Always, even on the clean path, print one line before staging: **"Committing to `$BR`."** It must never be silent.
 
@@ -370,8 +370,8 @@ When the user says "PR complete":
    ```
 
    Find the repo's naming pattern by looking at existing branches. Common patterns seen:
-   - `alexv2`, `alexv46` → pattern is `alexv{N}`, next is `alexv{N+1}`
-   - `botsv3`, `botsv7` → pattern is `botsv{N}`
+   - `devv2`, `devv46` → pattern is `devv{N}`, next is `devv{N+1}`
+   - `workv3`, `workv7` → pattern is `workv{N}`
    - `feature/auth-1`, `feature/auth-2` → pattern is `feature/{name}-{N}`
 
    Extract the highest N across all branches (local + remote), increment by 1.

@@ -6,9 +6,9 @@ also be a `http://localhost` URL (a running app or a worktree).
 
 ```json
 {
-  "title": "Track record: year navigation",
+  "title": "Archive: year navigation",
   "kind": "web",
-  "source": ["site/track-record.html", "site/css/site.css"],
+  "source": ["site/archive.html", "site/css/site.css"],
   "bar": [
     "A reader on a phone reaches 2024 in one tap from anywhere on the page",
     "The site header stays the real site header"
@@ -29,7 +29,7 @@ also be a `http://localhost` URL (a running app or a worktree).
   ],
   "applied": {
     "pick": "r2 B",
-    "files": ["site/track-record.html"],
+    "files": ["site/archive.html"],
     "shots": ["shots/applied-desktop.png", "shots/applied-phone.png"],
     "note": "Matches r2 B; the rail sits 4px lower on a phone because of the real header height."
   }

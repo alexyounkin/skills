@@ -9,7 +9,7 @@ Every variant in a round is built the same way as option 0, from the same inputs
 **Static site** (plain HTML, a `public/` folder, a built static page):
 
 ```bash
-python3 $S/web_copy.py <site>/track-record.html $T/r1/0.html --site-root <site>
+python3 $S/web_copy.py <site>/archive.html $T/r1/0.html --site-root <site>
 cp $T/r1/0.html $T/r1/A.html     # then edit A.html: markup, or a <style> block at the end of <head>
 ```
 

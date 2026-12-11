@@ -11,7 +11,8 @@ description: >-
   beats, landing sentences, setup/payoff pairs, parallel sentence templates,
   stacked noun phrases, nominalization, performed enthusiasm), and replaces inflated
   importance with concrete mechanism. Merges the rule sets of adewale/anti-slop-writing,
-  hardikpandya/stop-slop, and eric-tramel/slop-guard into one filter.
+  hardikpandya/stop-slop, and eric-tramel/slop-guard into one filter, plus one
+  pattern from petergyang/no-ai-slop.
 ---
 
 # Anti-AI-Slop
@@ -1254,15 +1255,15 @@ Fixed: three rhythm-matched fragments rewritten with the causal relations stated
 ---
 
 ## Sources
-Merged and reconciled from three open-source projects (all MIT):
+Merged and reconciled from three open-source projects (all MIT), plus one pattern from a fourth (below):
 - [adewale/anti-slop-writing](https://github.com/adewale/anti-slop-writing): mechanism-over-importance doctrine, flatten/connective tests, false-positive restraint
-- [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop): active-voice rules, structural anti-patterns, the quick checklist
+- [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop): active-voice rules, structural anti-patterns, the quick checklist, the before/after examples, and the jargon replacement table
 - [eric-tramel/slop-guard](https://github.com/eric-tramel/slop-guard): the exhaustive word/phrase dictionaries and density thresholds
 
 Later additions, with where they came from:
 
-- 2026-09-14, an Instagram reel on AI writing tells: a
-  sixteen-item list of tells. Twelve were already covered. The four that weren't
+- 2026-09-14, Sam Gaudet (@sam.gaudet), ["17 signs you used AI in your content"](https://www.instagram.com/reel/DdOy7Y_SFiE/)
+  (Instagram reel): a 17-item list of tells. Twelve were already covered. The four that weren't
   became #6's pre-frames, #9A emoji as decoration, #23's forced negative hook, and
   #25 over-explaining what the audience already knows, plus the texture note under
   "Anchoring to a target voice". The reel's "no typos" item is deliberately NOT a
