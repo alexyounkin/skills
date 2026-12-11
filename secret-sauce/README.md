@@ -83,6 +83,7 @@ The secret sauce: the mental models behind these skills live in my mental-models
 - [Maker's vs manager's schedule](https://github.com/alexyounkin/mental-models/blob/main/business/makers-vs-managers-schedule.md)
 - [Light vs deep work blocks](https://github.com/alexyounkin/mental-models/blob/main/business/light-vs-deep-work-blocks.md)
 - [Every business has shit](https://github.com/alexyounkin/mental-models/blob/main/business/every-business-has-shit.md)
+- [Speed and fast feedback loops](https://github.com/alexyounkin/mental-models/blob/main/business/speed-and-fast-feedback-loops.md)
 
 ## Markets
 
