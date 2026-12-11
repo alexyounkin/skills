@@ -105,6 +105,8 @@ The secret sauce: the mental models behind these skills live in my mental-models
 - [Envy](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/envy.md)
 - [What drives people](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/what-drives-people.md)
 - [Long-term games with long-term people](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/long-term-games-with-long-term-people.md)
+- [Weather doesn't decide your mindset](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/weather-doesnt-decide-your-mindset.md)
+- [There is only the present](https://github.com/alexyounkin/mental-models/blob/main/life-and-happiness/there-is-only-the-present.md)
 
 ## Health
 
